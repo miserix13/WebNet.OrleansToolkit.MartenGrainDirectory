@@ -36,10 +36,6 @@
       <Pack>True</Pack>
       <PackagePath>\</PackagePath>
     </None>
-    <None Include="..\DataNixieBroadcast\README.md">
-      <Pack>True</Pack>
-      <PackagePath>\</PackagePath>
-    </None>
   </ItemGroup>
 
   <ItemGroup>
@@ -50,6 +46,13 @@
     <PackageReference Include="Microsoft.Orleans.Sdk" Version="10.4.2" />
     <PackageReference Include="Microsoft.Orleans.Server" Version="10.4.2" />
     <PackageReference Include="Npgsql" Version="11.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="README.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
   </ItemGroup>
 
 </Project>
