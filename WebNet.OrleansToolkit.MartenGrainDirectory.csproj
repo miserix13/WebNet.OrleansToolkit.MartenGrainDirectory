@@ -8,6 +8,10 @@
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
     <Title>WebNet.OrleansToolkit.MartenGrainDirectory</Title>
     <Authors>makutamiserix;miserix13</Authors>
+    <PackageProjectUrl>https://github.com/miserix13/WebNet.OrleansToolkit.MartenGrainDirectory</PackageProjectUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Description>The Marten grain directory provider for .NET Orleans</Description>
+    <PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
@@ -19,6 +23,17 @@
     <DebugType>none</DebugType>
     <WarningLevel>0</WarningLevel>
   </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\DataNixieBroadcast\LICENSE.txt">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+    <None Include="..\DataNixieBroadcast\README.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
 
   <ItemGroup>
     <PackageReference Include="Marten" Version="10.0.1" />
