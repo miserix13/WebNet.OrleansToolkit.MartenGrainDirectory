@@ -12,6 +12,7 @@
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <Description>The Marten grain directory provider for .NET Orleans</Description>
     <PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
+    <PackageTags>webnet;orleans;marten</PackageTags>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
